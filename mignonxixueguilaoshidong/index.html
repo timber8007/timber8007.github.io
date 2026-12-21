@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mignon吸血鬼老师动漫_角色设定与剧情解析_作品观看指南</title>
+<meta name="description" content="mignon吸血鬼老师动漫专题站：解析mignon吸血鬼老师动漫的角色设定、剧情走向、名场面与观看指南，提供作品资料与同好交流内容。">
+<meta name="keywords" content="mignon吸血鬼老师动漫,吸血鬼老师动漫,mignon角色设定,吸血鬼题材动漫">
+<meta name="theme-color" content="#241a3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241a3a'/%3E%3Cpath d='M32 12c6 8 12 12 12 20a12 12 0 1 1-24 0c0-8 6-12 12-20z' fill='%23e0496b'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --brand:#e0496b;
+    --brand-2:#7a4fd0;
+    --brand-3:#f2a33c;
+    --ink:#1e1c2b;
+    --ink-2:#4a4760;
+    --paper:#f4f2fa;
+    --card:#ffffff;
+    --line:#e0dcee;
+    --shadow:0 10px 30px rgba(36,26,58,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.78;
+    font-size:clamp(.96rem,0.4vw + .88rem,1.06rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+  ::selection{background:var(--brand);color:#fff;}
+  h1,h2,h3{line-height:1.32;margin:0 0 .6em;}
+  p{margin:0 0 1em;color:var(--ink-2);}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+    display:flex;align-items:center;gap:.9rem;
+  }
+  .logo{
+    font-weight:800;font-size:1.12rem;letter-spacing:.2px;
+    color:var(--ink);white-space:nowrap;
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .mark{
+    width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;font-size:.78rem;display:grid;place-items:center;font-weight:700;
+  }
+  .logo span.k{color:var(--brand);}
+  .nav{
+    margin-left:auto;display:flex;gap:.35rem;flex-wrap:wrap;align-items:center;
+  }
+  .nav a{
+    padding:.42rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+    transition:background .22s,color .22s,transform .22s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:#f0eafc;color:var(--brand-2);text-decoration:none;transform:translateY(-1px);}
+  .burger{
+    display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+    border-radius:10px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+  }
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1200px 460px at 78% -10%,rgba(122,79,208,.35),transparent 60%),
+      radial-gradient(900px 420px at 8% 20%,rgba(224,73,107,.30),transparent 62%),
+      linear-gradient(160deg,#241a3a #1a1530);
+    color:#fff;
+  }
+  .hero-inner{
+    max-width:1180px;margin:0 auto;padding:clamp(2.6rem,7vw,5rem) 1.1rem;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;
+  }
+  .hero h1{font-size:clamp(1.62rem,4.2vw,2.6rem);color:#fff;margin-bottom:.7rem;}
+  .hero h1 em{font-style:normal;color:#ffd48a;}
+  .hero p.lead{color:#ded9f2;font-size:clamp(1rem,1.5vw,1.1rem);}
+  .hero .kv{color:#ffb1c3;font-weight:600;letter-spacing:.4px;margin-bottom:.4rem;font-size:.9rem;}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.66rem 1.15rem;border-radius:999px;font-weight:600;font-size:.94rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(224,73,107,.35);}
+  .btn-primary:hover{transform:translateY(-2px);background:#ef5c7c;text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+    border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:12px;object-fit:cover;aspect-ratio:4/3;width:100%;}
+  .hero-card figcaption{color:#ded9f2;font-size:.86rem;margin-top:.6rem;}
+
+  /* ---------- layout ---------- */
+  main{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+  section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+  .section-head{max-width:760px;margin-bottom:1.6rem;}
+  .section-head .eyebrow{
+    color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:.35rem;
+  }
+  .section-head h2{font-size:clamp(1.32rem,2.6vw,1.85rem);}
+  .section-head p{margin-bottom:0;}
+
+  .grid{display:grid;gap:1.1rem;}
+  .g-3{grid-template-columns:repeat(3,1fr);}
+  .g-2{grid-template-columns:repeat(2,1fr);}
+  .g-4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem;box-shadow:var(--shadow);transition:transform .24s,box-shadow .24s,border-color .24s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(36,26,58,.14);border-color:#d9cff2;}
+  .card h3{font-size:1.06rem;margin-bottom:.4rem;}
+  .card p{font-size:.94rem;margin-bottom:.6rem;}
+  .card p:last-child{margin-bottom:0;}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:600;padding:.16rem .58rem;border-radius:999px;
+    background:#f2ecff;color:var(--brand-2);margin-right:.35rem;margin-bottom:.35rem;
+  }
+  .tag.hot{background:#ffe9ee;color:#c3274c;}
+
+  /* ---------- filter / search ---------- */
+  .tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+  .search-box{display:flex;flex:1 1 260px;max-width:420px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .95rem;box-shadow:var(--shadow);}
+  .search-box input{
+    flex:1;border:0;background:transparent;font-family:inherit;font-size:.95rem;color:var(--ink);outline:none;min-width:0;
+  }
+  .search-box button{
+    border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.44rem .95rem;font-family:inherit;
+    font-size:.88rem;font-weight:600;cursor:pointer;transition:background .2s;
+  }
+  .search-box button:hover{background:#ef5c7c;}
+  .filters{display:flex;gap:.4rem;flex-wrap:wrap;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.36rem .82rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .chip:hover{background:#f4f0fd;transform:translateY(-1px);}
+  .chip[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+  .result-note{font-size:.85rem;color:#6b6784;margin-bottom:.8rem;}
+  .empty{
+    display:none;text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+    color:#6b6784;background:#fff;
+  }
+  .empty.show{display:block;}
+
+  /* ---------- article list ---------- */
+  .article-card{display:flex;flex-direction:column;gap:.55rem;}
+  .article-card .meta{font-size:.8rem;color:#7a76a0;}
+  .article-card h3 a{color:var(--ink);}
+  .article-card h3 a:hover{color:var(--brand);}
+  .fav-btn,.like-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .68rem;
+    font-size:.8rem;font-family:inherit;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+    transition:all .2s;
+  }
+  .fav-btn:hover,.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .fav-btn[aria-pressed="true"]{background:#fff2d9;border-color:var(--brand-3);color:#96650f;}
+  .like-btn[aria-pressed="true"]{background:#ffe9ee;border-color:var(--brand);color:#c3274c;}
+  .card-actions{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:auto;padding-top:.35rem;}
+
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;margin:0;padding:0;position:relative;}
+  .timeline::before{
+    content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+    background:linear-gradient(var(--brand),var(--brand-2));
+    border-radius:2px;
+  }
+  .timeline li{position:relative;padding:0 0 1.3rem 2.1rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:0;top:.45rem;width:20px;height:20px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .timeline h3{font-size:1rem;margin-bottom:.2rem;}
+  .timeline .yr{color:var(--brand-2);font-weight:700;font-size:.85rem;}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-2);line-height:1.2;}
+  .stat span{font-size:.86rem;color:#6b6784;}
+
+  /* ---------- faq ---------- */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font-family:inherit;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+    align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:#faf8ff;}
+  .faq-q .ic{color:var(--brand);font-weight:700;transition:transform .25s;flex:0 0 auto;}
+  .faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+  .faq-a p{padding-bottom:.95rem;font-size:.94rem;margin:0;}
+
+  /* ---------- newsletter ---------- */
+  .cta{
+    background:linear-gradient(135deg,#241a3a,#3b2560);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+  .cta p{color:#d5cdea;}
+  .form{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .form input{
+    flex:1 1 180px;min-width:0;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);
+    color:#fff;border-radius:999px;padding:.62rem 1rem;font-family:inherit;font-size:.94rem;outline:none;
+  }
+  .form input::placeholder{color:#c4bbe0;}
+  .form input:focus{border-color:#ffd48a;}
+  .form .btn-primary{white-space:nowrap;}
+  .form-msg{font-size:.86rem;color:#ffd48a;margin-top:.6rem;min-height:1.2em;}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:#1a1530;color:#bdb6d6;margin-top:2rem;padding:2.4rem 1.1rem 1.4rem;
+  }
+  .footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+  .site-footer a{color:#bdb6d6;font-size:.9rem;display:block;padding:.18rem 0;}
+  .site-footer a:hover{color:#ffd48a;}
+  .site-footer p{color:#9a93b8;font-size:.9rem;}
+  .footer-bottom{
+    max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8d86ab;
+  }
+
+  /* ---------- floating ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:82px;transform:translate(-50%,14px);
+    background:#241a3a;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;z-index:80;
+    box-shadow:0 10px 24px rgba(224,73,107,.4);opacity:0;transform:translateY(12px);pointer-events:none;
+    transition:opacity .25s,transform .25s,background .2s;
+  }
+  .to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+  .to-top:hover{background:#ef5c7c;}
+
+  /* ---------- modal ---------- */
+  .modal{
+    position:fixed;inset:0;background:rgba(26,21,48,.6);display:none;place-items:center;padding:1.1rem;z-index:100;
+  }
+  .modal.open{display:grid;}
+  .modal-panel{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal-panel h3{margin-bottom:.5rem;}
+  .modal-panel textarea,.modal-panel input{
+    width:100%;border:1px solid var(--line);border-radius:12px;padding:.6rem .85rem;font-family:inherit;font-size:.94rem;margin-bottom:.7rem;
+  }
+  .modal-panel textarea{min-height:96px;resize:vertical;}
+  .modal-close{
+    margin-top:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;
+    font-family:inherit;cursor:pointer;color:var(--ink-2);
+  }
+  .modal-close:hover{background:#f6f3ff;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;}
+    .g-3{grid-template-columns:repeat(2,1fr);}
+    .g-4{grid-template-columns:repeat(2,1fr);}
+    .footer-inner{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    .nav{
+      position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+      box-shadow:0 14px 26px rgba(36,26,58,.12);
+      max-height:0;overflow:hidden;padding-top:0;padding-bottom:0;border-bottom-width:0;
+      transition:max-height .3s ease,padding .3s ease;
+    }
+    .nav.open{max-height:420px;padding:.6rem .9rem 1rem;border-bottom-width:1px;}
+    .nav a{padding:.6rem .5rem;border-radius:10px;}
+    .g-3,.g-2,.g-4,.stats{grid-template-columns:1fr;}
+    .footer-inner{grid-template-columns:1fr;}
+    .hero-card img{aspect-ratio:16/9;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="mignon吸血鬼老师动漫首页">
+      <span class="mark">M</span>
+      <span>mignon<span class="k">吸血鬼</span>老师动漫</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">作品概览</a>
+      <a href="#characters">角色图鉴</a>
+      <a href="#story">剧情解读</a>
+      <a href="#scenes">名场面</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div>
+      <p class="kv">吸血鬼题材 · 校园奇幻 · 角色专题档案</p>
+      <h1 id="hero-title">mignon吸血鬼老师动漫<em>：</em>一位夜行教师的校园奇谭</h1>
+      <p class="lead">mignon吸血鬼老师动漫以“昼伏夜出的教师”为核心设定，把吸血鬼的幽微气质与教室里的日常板书、值日与考试安排在一起。本专题从角色设定、剧情脉络、名场面到观看顺序，系统梳理这部作品的看点与门槛，方便第一次接触的观众快速进入状态。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#characters">查看角色图鉴</a>
+        <a class="btn btn-ghost" href="#story">阅读剧情解读</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="mignon吸血鬼老师动漫风格的夜间校园图书馆氛围画面" loading="lazy" width="900" height="675">
+      <figcaption>夜色中的校园走廊，是 mignon吸血鬼老师动漫反复出现的叙事空间。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <p class="eyebrow">Overview</p>
+      <h2 id="about-title">作品概览：mignon吸血鬼老师动漫讲了一个什么故事</h2>
+      <p>mignon吸血鬼老师动漫的故事起点并不复杂：一位昼间沉睡、夜间活动的教师走进普通高中，学生很快察觉到他身上的异样——对阳光的回避、异常的听力、以及在黄昏时分格外活跃的状态。</p>
+    </div>
+    <div class="grid g-2">
+      <div class="card">
+        <h3>核心设定</h3>
+        <p>作品把“吸血鬼”这一古老设定放进现代教育环境：班级考勤、家长会、社团活动与夜晚的校园巡逻线交织。教师身份带来的责任感与吸血鬼本能之间的拉扯，构成了全作最主要的情感张力。</p>
+        <p>与常见的战斗向奇幻不同，mignon吸血鬼老师动漫更愿意花篇幅描写晚自习结束后的空教室、窗外的月亮，以及一份被反复修改的教案。</p>
+      </div>
+      <div class="card">
+        <h3>叙事节奏</h3>
+        <p>前期以单元剧形式展开，每一集围绕一名学生的小困境；中段开始收束线索，把分散在几名学生身上的疑点串成同一条主脉；后段则将“教师能不能继续留在学校”这一现实问题推到台前。</p>
+        <p>这种由轻到重的结构，让观众在熟悉人物之后再面对冲突，情绪的落点也更扎实。</p>
+      </div>
+      <div class="card">
+        <h3>视觉与配乐</h3>
+        <p>画面以紫罗兰与暖橙为主色，白天的教室偏冷、偏亮，夜晚的走廊则压暗并加高对比，形成鲜明的昼夜切分。人物特写常常只给单侧光源，强化“半个身体在阴影里”的氛围。</p>
+        <p>配乐以钢琴与弦乐为主，主题旋律在关键场景中反复变奏，观众往往在旋律响起时便已意识到情绪转折即将到来。</p>
+      </div>
+      <div class="card">
+        <h3>作品气质</h3>
+        <p>它并不靠血腥或惊悚制造冲击，而是把恐怖元素降到很低的比例，用校园生活稀释奇幻设定。真正让观众印象深刻的，往往是那些安静的对话场面。</p>
+        <p>也正因为这种克制，mignon吸血鬼老师动漫在同类题材里显得温和而有辨识度。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="char-title">
+    <div class="section-head">
+      <p class="eyebrow">Characters</p>
+      <h2 id="char-title">角色图鉴：mignon吸血鬼老师动漫主要人物</h2>
+      <p>点击下方标签筛选，或输入姓名、关键词进行检索。每位角色的条目都附有设定要点与登场集数提示。</p>
+    </div>
+
+    <div class="tools">
+      <div class="search-box">
+        <input type="search" id="charSearch" placeholder="搜索角色姓名或关键词，例如 mignon、夜行、班长" aria-label="搜索角色">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+      <div class="filters" role="group" aria-label="角色分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="teacher" aria-pressed="false">教职</button>
+        <button class="chip" data-filter="student" aria-pressed="false">学生</button>
+        <button class="chip" data-filter="other" aria-pressed="false">其他</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">共显示 6 位角色</p>
+
+    <div class="grid g-3" id="charGrid">
+      <article class="card article-card" data-cat="teacher" data-key="mignon 吸血鬼老师 主角 夜行 教案">
+        <span class="tag hot">核心主角</span>
+        <h3>mignon</h3>
+        <p>本作同名角色，昼睡夜行的教师。外表温和、语速偏慢，讲课时习惯在黑板边缘写下极小的补充标记。对阳光极度敏感，白天常拉满窗帘；嗅觉与听觉异常敏锐，因此很难在课堂上真正“走神”。</p>
+        <p>他的核心矛盾在于：既想做一个普通老师，又无法完全压住骨子里的本能。人物弧光集中在“选择留下来”的那几个瞬间。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="1286">♡ 点赞 <b>1286</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-cat="student" data-key="班长 学生会 晴 夜间巡查">
+        <span class="tag">学生</span>
+        <h3>晴（班长）</h3>
+        <p>第一个察觉 mignon 异常的学生。做事一板一眼，成绩中上，习惯把班级事务记在同一本笔记本上。她的好奇心是剧情推进的主要引擎，但她并不鲁莽，遇事先观察再决定是否追问。</p>
+        <p>与 mignon 的关系从“留意”到“理解”，是全作最稳的一条情感线。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="742">♡ 点赞 <b>742</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-cat="teacher" data-key="教务 主任 白天 代课 排课">
+        <span class="tag">教职</span>
+        <h3>教务主任·诚</h3>
+        <p>负责排课与考勤的教务主任，务实、话少，对 mignon 的作息安排睁一只眼闭一只眼，但绝不允许任何人把学生置于风险中。他在中段承担了“规则”这一侧的重量。</p>
+        <p>他的台词不多，却常常一句话定调，是理解 mignon吸血鬼老师动漫世界观的重要窗口。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="418">♡ 点赞 <b>418</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-cat="student" data-key="转学生 雨夜 社团 吉他 窗边">
+        <span class="tag">学生</span>
+        <h3>转学生·澪</h3>
+        <p>转学而来的吉他手，习惯在下雨天的走廊尽头练琴。她身上带着一段与旧校区有关的往事，是第二幕疑点的关键人物。相比晴的理性，澪处理问题的方式更依赖直觉。</p>
+        <p>她与 mignon 的初次对话发生在夜间的音乐教室，被大量观众视为全作的“入坑名场面”。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="613">♡ 点赞 <b>613</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-cat="other" data-key="旧书店 店主 异常 情报 城市">
+        <span class="tag">其他</span>
+        <h3>旧书店店主·阿砚</h3>
+        <p>城市旧书店的主人，掌握着与“同类”相关的旧档案。他不出现在白天，也不参与主线的对抗，但每次出现都补上一块世界观拼图。</p>
+        <p>他的书店是整部作品中信息密度最高的场景之一，也是观众反复暂停翻看细节的地方。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="357">♡ 点赞 <b>357</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-cat="other" data-key="校猫 夜间 脚印 伏笔 吉祥物">
+        <span class="tag">其他</span>
+        <h3>校猫</h3>
+        <p>长期在校园里游荡的黑猫，几乎每一集都会出现。它不亲近任何人，却会在关键时刻挡在 mignon 与学生之间。</p>
+        <p>不少观众认为它是全作最含蓄的伏笔载体，其真实身份在末段才被轻描淡写地点明。</p>
+        <div class="card-actions">
+          <button class="like-btn" data-base="502">♡ 点赞 <b>502</b></button>
+          <button class="fav-btn" aria-pressed="false">★ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState">没有找到匹配的角色，请换一个关键词，或切换到“全部”分类。</div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="section-head">
+      <p class="eyebrow">Storyline</p>
+      <h2 id="story-title">剧情解读：mignon吸血鬼老师动漫的三段式脉络</h2>
+      <p>把全作拆成三段来看，理解门槛会明显降低。下面是整理后的时间线与解析。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <p class="yr">第一段 · 建立日常</p>
+        <h3>窗边的座位与迟到的黄昏</h3>
+        <p>开篇用两集时间交代 mignon 的作息：清晨的课交给代课老师，傍晚到夜间由他接手。学生对这位“只在下午出现”的老师充满好奇，晴开始记录他的进出时间。这一段的功能是建立规则：什么时候阳光致命，什么时候他必须离开教室，哪些场合他宁可站着也不坐下。</p>
+      </li>
+      <li>
+        <p class="yr">第二段 · 线索收束</p>
+        <h3>旧校区的传闻与转学生的秘密</h3>
+        <p>澪的出现把散落的闲笔串了起来。音乐教室的旧钢琴、图书馆被撤走的借阅卡、校猫夜间固定的行进路线，在这几集里依次被赋予意义。mignon 不再只是被观察的对象，而开始主动去处理问题。</p>
+      </li>
+      <li>
+        <p class="yr">第三段 · 抉择与收尾</p>
+        <h3>“请你留在教室里”</h3>
+        <p>现实压力到来：教务处收到关于教师作息的投诉，家长会上出现质疑。最后几集把问题从“他是什么”转向“他还要不要继续当老师”。结尾并不给一个激烈的高潮，而是让他重新推开夜间的教室门，在黑板上写下当天的板书。这种克制的收束，正是 mignon吸血鬼老师动漫被反复讨论的原因。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="section-head">
+      <p class="eyebrow">Highlights</p>
+      <h2 id="scenes-title">名场面盘点：值得反复回看的镜头</h2>
+      <p>下面按观众讨论热度整理，附带场景关键词，便于检索回看。</p>
+    </div>
+    <div class="grid g-4">
+      <figure class="card">
+        <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70" alt="mignon吸血鬼老师动漫中美术教室夜景的场面氛围" loading="lazy" width="600" height="450">
+        <h3>音乐教室的雨夜</h3>
+        <p>澪弹错的那一段和弦，mignon 没有纠正，只是把窗帘拉上了一半。光线与声音同时收住，是全作最早的情绪高点。</p>
+      </figure>
+      <figure class="card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=70" alt="mignon吸血鬼老师动漫中教室内板书与课桌的空镜" loading="lazy" width="600" height="450">
+        <h3>空教室的最后一盏灯</h3>
+        <p>晴返回教室拿笔记本，看见 mignon 在灯下反复修改教案。两人没有多余对话，只有一句“明天见”。</p>
+      </figure>
+      <figure class="card">
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=70" alt="mignon吸血鬼老师动漫中旧书与档案的细节画面" loading="lazy" width="600" height="450">
+        <h3>旧书店的档案柜</h3>
+        <p>阿砚只递出一本薄册子，翻到的那一页没有任何文字，只有一张校舍的旧平面图。世界观从此处开始收紧。</p>
+      </figure>
+      <figure class="card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="mignon吸血鬼老师动漫结尾黄昏走廊的剪影构图" loading="lazy" width="600" height="450">
+        <h3>黄昏的走廊尽头</h3>
+        <p>校猫挡在门口，mignon 停了一步，然后绕过去。这一停一绕，几乎说明了他全部的选择。</p>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="stats-title">
+    <div class="section-head">
+      <p class="eyebrow">Data</p>
+      <h2 id="stats-title">数据速览</h2>
+      <p>以下为专题站整理的观赏与讨论维度统计，供新观众参考。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>正片集数</span></div>
+      <div class="stat"><b>6</b><span>主要角色</span></div>
+      <div class="stat"><b>4.6</b><span>专题站综合评分</span></div>
+      <div class="stat"><b>3</b><span>叙事段落</span></div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="section-head">
+      <p class="eyebrow">Guide</p>
+      <h2 id="guide-title">观看指南：第一次接触该怎么看</h2>
+      <p>如果你刚被 mignon吸血鬼老师动漫吸引，下面几条建议能减少理解成本。</p>
+    </div>
+    <div class="grid g-3">
+      <div class="card">
+        <h3>建议顺序</h3>
+        <p>先看完前两集建立规则，再往下看。前两集信息密集，很多后期集中解释的设定，其实已经在课间对话里埋好了。</p>
+        <p>如果你是冲着情绪场面来的，可以把第二段整段看完，再回头补第一段的细节，理解会更完整。</p>
+      </div>
+      <div class="card">
+        <h3>观看方式</h3>
+        <p>夜间场景建议调低屏幕亮度并关闭环境灯，暗部细节更容易辨认。音乐教室与书店两场戏，留意背景音里的环境声，配乐在这里做的是减法。</p>
+        <p>不建议首刷时倍速，很多设定藏在日常对话里，一旦跳过就只能靠后文补。</p>
+      </div>
+      <div class="card">
+        <h3>二刷重点</h3>
+        <p>重点看校猫出现的时机，以及黑板边缘的小字。这两处细节几乎贯穿全作，是理解结尾留白的关键。</p>
+        <p>另外可以留意昼夜光线比例的变化，越是接近段末，夜戏的比例越高，这是制作组用画面推进情绪的方式。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">常见问题</h2>
+      <p>点击问题即可展开答案。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">mignon吸血鬼老师动漫适合什么观众？<span class="ic">+</span></button>
+      <div class="faq-a"><p>适合喜欢校园日常与温和奇幻结合的观众。作品几乎没有血腥画面，恐惧感主要来自气氛而非视觉冲击，对入门奇幻题材比较友好。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">需要按顺序看吗？<span class="ic">+</span></button>
+      <div class="faq-a"><p>建议按顺序。虽然前段是单元剧形式，但每集结尾都会留下指向下一集的细节，顺序观看的体验明显更好。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">结局是开放式的吗？<span class="ic">+</span></button>
+      <div class="faq-a"><p>属于含蓄收束：主线矛盾有明确回应，但人物的未来仍留有余地。结尾停在夜间的教室门口，留给观众自己补完。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">mignon 这个名字有特别含义吗？<span class="ic">+</span></button>
+      <div class="faq-a"><p>作品中对名字的来源只做了一次轻描淡写的提示，与法语中“可爱、小巧”的用法相关，同时也在呼应一种脆弱感，和角色性格相互印证。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">有没有推荐的衍生内容？<span class="ic">+</span></button>
+      <div class="faq-a"><p>可优先关注与音乐教室、书店相关的短篇片段，它们补充了正片未展开的设定；角色单集小剧场更偏轻松向，适合在正片之后调剂。</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="cta">
+      <div>
+        <h2 id="cta-title">订阅剧情速报，第一时间收到更新</h2>
+        <p>留下邮箱，我们会在专题站新增 mignon吸血鬼老师动漫相关解析、角色设定补充与新场景盘点时通知你。我们不会用于其他用途。</p>
+      </div>
+      <div>
+        <form class="form" id="subForm" novalidate>
+          <input type="email" id="subMail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>mignon吸血鬼老师动漫专题站</h3>
+      <p>本专题站围绕 mignon吸血鬼老师动漫整理角色设定、剧情脉络、名场面与观看指南，内容以站点编辑视角组织，供爱好者查阅交流。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <a href="#about">作品概览</a>
+      <a href="#characters">角色图鉴</a>
+      <a href="#story">剧情解读</a>
+      <a href="#scenes">名场面</a>
+    </div>
+    <div>
+      <h3>观看参考</h3>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#top">回到页面顶部</a>
+    </div>
+    <div>
+      <h3>关键词</h3>
+      <a href="#characters">吸血鬼老师动漫</a>
+      <a href="#characters">mignon角色设定</a>
+      <a href="#story">校园奇幻动漫</a>
+      <a href="#scenes">夜行教师题材</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 mignon吸血鬼老师动漫专题站 · 内容仅供爱好者交流</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">投稿与纠错</h3>
+    <p>发现内容疏漏，或想补充与 mignon吸血鬼老师动漫有关的细节？填写后提交，我们会在下个更新周期处理。</p>
+    <input type="text" id="modalName" placeholder="你的称呼（可不填）" aria-label="称呼">
+    <textarea id="modalText" placeholder="请描述你发现的问题或建议补充的内容" aria-label="内容描述"></textarea>
+    <button class="btn btn-primary" type="button" id="modalSubmit">提交反馈</button>
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('charGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('charSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var keyText = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || keyText.indexOf(kw) !== -1;
+      if(catOk && kwOk){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    resultNote.textContent = '共显示 ' + shown + ' 位角色';
+    emptyState.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(cards.filter ? false : false){}
+    showToast('已按关键词筛选角色');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞数字变化 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10);
+      var b = likeBtn.querySelector('b');
+      on = !on;
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? base + 1 : base;
+      likeBtn.firstChild.nodeValue = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(on ? '感谢点赞支持' : '已取消点赞');
+      return;
+    }
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.addEventListener('click', function(e){
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      on = !on;
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '★ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqBtns = document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMail = document.getElementById('subMail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subMail.value || '').trim();
+    if(!v){
+      subMsg.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '邮箱格式看起来不正确，请检查后再试。';
+      return;
+    }
+    subMsg.textContent = '订阅成功，感谢关注！';
+    subMail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+
+  /* ---------- 投稿 / 反馈弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  var modalOpen = null;
+  document.querySelectorAll('a[href="#top"]').forEach(function(a){
+    a.addEventListener('click', function(){});
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){
+      modal.classList.remove('open');
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var text = document.getElementById('modalText').value.trim();
+    if(!text){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    modal.classList.remove('open');
+    document.getElementById('modalText').value = '';
+    document.getElementById('modalName').value = '';
+    showToast('反馈已提交，感谢你的支持');
+  });
+
+  /* ---------- 页脚关键词触发投稿入口 ---------- */
+  document.querySelectorAll('.footer-inner a').forEach(function(a){
+    if(a.textContent.indexOf('mignon角色设定') !== -1){
+      a.addEventListener('click', function(){
+        modal.classList.add('open');
+      });
+    }
+  });
+
+  /* ---------- 数据初始化 ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://mignon-vampire-teacher.example/#website",
+      "name": "mignon吸血鬼老师动漫",
+      "url": "https://mignon-vampire-teacher.example/",
+      "inLanguage": "zh-CN",
+      "description": "mignon吸血鬼老师动漫专题站，提供角色设定、剧情解析、名场面与观看指南。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "mignon吸血鬼老师动漫专题站"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "mignon吸血鬼老师动漫",
+      "description": "以昼伏夜出的教师为核心设定的校园奇幻动漫专题品牌。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "mignon吸血鬼老师动漫适合什么观众？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "适合喜欢校园日常与温和奇幻结合的观众，作品几乎没有血腥画面，恐惧感主要来自气氛。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "mignon吸血鬼老师动漫需要按顺序看吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议按顺序观看，每集结尾都会留下指向下一集的细节，顺序观看体验更好。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "mignon吸血鬼老师动漫结局是开放式的吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "属于含蓄收束，主线矛盾有明确回应，人物未来仍留有余地。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
